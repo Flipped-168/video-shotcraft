@@ -8,9 +8,9 @@
 
 # video-shotcraft
 
-[English](README.md) | [中文](README_CN.md) | [日本語](README_JA.md) | **Русский**
+[English](README.md) | [中文](README_CN.md) | [繁體中文](README_TW.md) | [日本語](README_JA.md) | **Русский**
 
-[![Галерея](https://img.shields.io/badge/Gallery-live%20previews-d3923c)](https://vincentwei1021.github.io/video-shotcraft/)
+[![Галерея](https://img.shields.io/badge/Gallery-live%20previews-d3923c)](https://vincentwei1021.github.io/video-shotcraft/) <a href="#wechat-community"><img src="https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20WeChat-07C160?style=flat&amp;logo=wechat&amp;logoColor=white" alt="Сообщество WeChat" height="20"></a>
 [![Витрина](https://img.shields.io/badge/Showcase-community%20videos-7c3aed)](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
 [![Звёзды GitHub](https://img.shields.io/github/stars/Vincentwei1021/video-shotcraft)](https://github.com/Vincentwei1021/video-shotcraft/stargazers)
@@ -61,22 +61,23 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://go.apimart.ai/tw-video-shotcraft"><img src="./assets/readme/sponsors/apimart.png" width="200" alt="Логотип APIMart"></a><br>
-  <a href="https://go.apimart.ai/tw-video-shotcraft"><b>APIMart</b></a>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="Логотип APINEBULA"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
-  <p>Спасибо APIMart за поддержку проекта! APIMart — доступная API-платформа для генерации изображений и видео с ИИ: GPT-Image-2 от $0.006 за изображение, 160+ изображений за доллар. Один асинхронный API для изображений и видео: отправьте задачу, получите ID и заберите результат опросом или через обратный вызов. Генерируйте десятки тысяч изображений пакетами без тайм-аутов, меняйте модели без изменения кода. Оплата по использованию, без абонентской платы — <a href="https://go.apimart.ai/tw-video-shotcraft">зарегистрируйтесь здесь</a>, чтобы начать.</p>
+  <p>Спасибо APINEBULA за поддержку проекта! APINEBULA — корпоративная платформа агрегации ИИ от 银河录像局. Используя ресурсы материнской платформы, она предоставляет разработчикам, командам и компаниям стабильный и экономичный доступ к API больших языковых моделей. Один API объединяет полнофункциональные Claude, GPT, Gemini и другие ведущие модели; цены на модели начинаются от 6% стандартной стоимости. Для компаний доступны высокая параллельность запросов, официальные договоры, оплата с расчётного счёта и выставление счетов.</p>
+  <p><a href="https://apinebula.ai/ref/HLROcb4p">Зарегистрируйтесь по этой ссылке</a> и введите промокод <b>video</b> при пополнении, чтобы получить <b>скидку 10%</b>.</p>
 </td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.packyapi.ai/register?aff=l9IZ"><img src="./assets/readme/sponsors/packycode.png" width="200" alt="Логотип PackyCode"></a><br>
-  <a href="https://www.packyapi.ai/register?aff=l9IZ"><b>PackyCode</b></a>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="Логотип OpenLux"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
-  <p>Получите доступ к ведущим ИИ-моделям через PackyCode с единой точкой доступа API и одним API-ключом. Быстрый и надёжный доступ с автоматическим переключением при сбоях и выделенными высокоскоростными маршрутами для Codex и Claude Code.</p>
-  <p>Начните с $1 бесплатных средств, скидки на первое пополнение и экономии до 80% на доступных по акции маршрутах. Платите в RMB без наценок за конвертацию валюты и дополнительных комиссий за пополнение.</p>
-  <p><a href="https://www.packyapi.ai/register?aff=l9IZ">Начать работу с PackyCode →</a></p>
+  <p>Спасибо OpenLux за поддержку проекта! OpenLux — единая ИИ-платформа для бизнеса, которая объединяет ведущие модели крупнейших поставщиков со всего мира. Платформа предлагает быстрый и надёжный сервис и оперативную техническую поддержку. Базовые цены на модели Claude, OpenAI и Gemini могут составлять всего 8,82%, 4% и 8% от официальных тарифов соответственно.</p>
+  <p>Специальное предложение для пользователей video-shotcraft: зарегистрируйтесь по нашей реферальной ссылке и получите скидку до 7,5% на пополнение баланса!</p>
+  <p><a href="https://www.openlux.ai/register?channel=c_n68puogw">Зарегистрироваться в OpenLux →</a></p>
 </td>
 </tr>
 <tr>
@@ -181,7 +182,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 | Черновик JianYing | По желанию: редактируемый проект JianYing (CapCut CN) с отдельными клипами для каждого плана, субтитрами и аудиодорожками |
 | Публикация в соцсетях | По запросу: публикация готового ролика через Upload-Post в TikTok, Instagram, YouTube, LinkedIn, X и других сервисах. Подтвердите подпись и платформы, затем выполните пробный запуск без публикации ([руководство](references/publish-upload-post.md)) |
 
-Также в комплекте: переиспользуемые компоненты Remotion (2.5D-камера для страниц, субтитры, переходы-вспышки, прокрутка цифр), 149 звуковых эффектов и
+Также в комплекте: переиспользуемые компоненты Remotion (2.5D-камера для страниц, субтитры, переходы-вспышки, прокрутка цифр), инструменты поиска и загрузки звуков Freesound и
 5 музыкальных треков, скрипты захвата страниц и сам производственный процесс (захват, визуальная концепция, раскадровка,
 звуковое оформление, синхронизация с музыкой, финальная проверка качества) в [references/](references/pipeline.md).
 
@@ -232,6 +233,7 @@ video-shotcraft/
 │   ├── aesthetic-rules.md   # Visual QA criteria
 │   ├── music-beat-sync.md   # BGM analysis and beat-sync methodology
 │   ├── sound-design.md      # Sound-design guidance and examples
+│   ├── sfx-sourcing.md      # Freesound search, download, analysis and credits
 │   ├── jianying-export.md   # JianYing (CapCut CN) project-export guide
 │   ├── publish-upload-post.md # Optional social publishing (Upload-Post API)
 │   └── workbench.md         # Motion workbench: manifest contract + editability rules
@@ -243,10 +245,9 @@ video-shotcraft/
 ├── workbench/               # Post-delivery motion workbench (Vite + Remotion Player)
 └── assets/
     ├── lib/                 # Reusable Remotion components
-    ├── scripts/             # Page-asset capture scripts
-    └── audio/               # Audio assets
-        ├── bgm/             # 5 BGM options
-        └── sfx/<category>/  # 149 SFX across 16 scene categories
+    ├── scripts/             # Page capture + Freesound CLI and offline tests
+    └── audio/
+        └── bgm/             # 5 BGM options; SFX downloaded per project
 ```
 
 Полный процесс описан в [SKILL.md](SKILL.md), [производственном процессе](references/pipeline.md) и
@@ -256,10 +257,13 @@ video-shotcraft/
 
 ## Аудио и ресурсы
 
-Звуковые эффекты распределены по 16 категориям сцен и материалов (`transition` `impact` `riser` `camera` `ui` `text`
-`paper` `film` `light` `data` `scifi` `mech` `glass` `fluid` `crowd` `counter`): сначала выберите категорию, затем
-тембр. Каталог и рекомендации по каждому файлу — в [sound-design.md](references/sound-design.md),
-источники и лицензии — в [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md).
+Звуковые эффекты загружаются напрямую с [Freesound](https://freesound.org) в проект каждого ролика.
+Общая локальная библиотека SFX удалена. [Руководство по подбору](references/sfx-sourcing.md) описывает поиск,
+фильтрацию CC0 / CC BY, загрузку MP3-превью, измерения и сохранение источников и атрибуции.
+CLI использует стандартную библиотеку Python; для загрузки и анализа нужен FFmpeg. API-ключ не требуется.
+Тайминг и сведение описаны в [sound-design.md](references/sound-design.md). Звуки шаблона сохранены для его
+воспроизведения и регрессионных проверок; для новых продуктовых роликов SFX подбираются на Freesound.
+Пять вариантов BGM остаются в `assets/audio/bgm/`.
 
 Скриншоты продукта в шаблоне — демонстрационные материалы. Перед публикацией замените их скриншотами своего
 продукта и проверьте, нужно ли обезличить данные продукта, клиентов или персональные данные.
@@ -267,7 +271,8 @@ video-shotcraft/
 ## Лицензия
 
 - Код и документация: [Apache-2.0](LICENSE).
-- Аудио в `assets/audio/`: у каждого файла своя лицензия, см. [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md).
+- Звуки Freesound: лицензия каждого файла записана в манифесте проекта; атрибуция CC BY должна быть опубликована вместе с роликом.
+- BGM: см. [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md). Звуки шаблона: [источники](template/public/audio/ATTRIBUTION.md).
 - У [Remotion](https://www.remotion.dev/) своя
   [лицензия](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): бесплатно для частных лиц и небольших
   команд; компаниям может потребоваться платная лицензия.
@@ -280,8 +285,12 @@ Loom**. Карточки описывают техники (тайминг, сг
 графика и фирменные ресурсы из этих роликов не включены. Все товарные знаки принадлежат их владельцам; ни одна из этих
 компаний не связана с проектом и не заявляла о его поддержке.
 
+Процесс подбора звуков Freesound вдохновлён **[vibe-motion/sound](https://github.com/vibe-motion/sound)**.
+Спасибо авторам за подход, сочетающий описание источника, длительность, число загрузок и оценок, а также лицензии.
+CLI поиска и загрузки Video Shotcraft реализован независимо.
+
 Также спасибо **[Remotion](https://www.remotion.dev/)**, на котором работают все демо и шаблоны проекта;
-**[Mixkit](https://mixkit.co/)** — источнику звуковых эффектов и музыки, включённых по его бесплатной лицензии; сообществам разработчиков игровой обратной связи
+**[Freesound](https://freesound.org)** и авторам звуков; **[Mixkit](https://mixkit.co/)** — за BGM и звуки исходного шаблона; сообществам разработчиков игровой обратной связи
 и анимации, чьи опубликованные принципы легли в основу ряда карточек; и **Claude Code**, с помощью которого
 эту библиотеку создавали, дорабатывали и проверяли тем же способом, которому учит навык.
 
@@ -302,3 +311,15 @@ Loom**. Карточки описывают техники (тайминг, сг
     <img alt="График истории звёзд" src="https://api.star-history.com/chart?repos=Vincentwei1021/video-shotcraft&type=date&legend=top-left&sealed_token=DQ8_yn0k8in6tP80CRd9Ghuk1fcdEW7poFh9ticGB3wMNO-E_i6g51sUiQWCAQYP0u0bjRweuIfGoRS8FnrIz86oFp1lcl5zu2vrEJrQOoNvwdUSwmm8XNPkAiln1o-EBAX0uU8k6ReIlSRufGLqpoxsWshMSZ9mmok6ox5XXIUO77b7zOgp2yRIH6yR" />
   </picture>
 </a>
+
+<a id="wechat-community"></a>
+
+## 💬 Сообщество WeChat
+
+Присоединяйтесь к «Vincent 的 AI 交流群 5», чтобы обсуждать приложения ИИ, программирование и создание видео.
+
+<a href="assets/wechat-group.png?v=5"><img src="assets/wechat-group.png?v=5" alt="QR-код AI-сообщества Vincent в WeChat" width="400"></a>
+
+Отсканируйте QR-код в WeChat. На телефоне сохраните изображение и выберите его из альбома в функции сканирования WeChat.
+
+QR-код действителен **до 2026-12-02**; ориентируйтесь на уведомление WeChat. Если срок истёк, [свяжитесь с Vincent в X](https://x.com/VincentWei93), чтобы узнать актуальный способ вступить.
